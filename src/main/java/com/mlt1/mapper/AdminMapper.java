@@ -1,0 +1,10 @@
+package com.mlt1.mapper;
+
+import com.mlt1.entity.Admin;
+import org.apache.ibatis.annotations.Param;
+import org.springframework.stereotype.Repository;
+
+@Repository
+public interface AdminMapper {
+    Admin selectUser(@Param("username") String username,@Param("password")  String password);
+}

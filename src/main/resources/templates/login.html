@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>患者信息管理系统 - 登录</title>
+</head>
+<body>
+<h2>患者信息管理系统</h2>
+<!-- 错误提示 -->
+<p style="color:red" th:text="${msg}" th:if="${msg}"></p>
+<form action="/login" method="post">
+    <div>
+        账号：<input type="text" name="username" required>
+    </div>
+    <div style="margin: 10px 0;">
+        密码：<input type="password" name="password" required>
+    </div>
+    <div>
+        <button type="submit">登录</button>
+    </div>
+</form>
+</body>
+</html>

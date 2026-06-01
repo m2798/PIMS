@@ -1,0 +1,13 @@
+package com.mlt1;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class Myspringboot1ApplicationTests {
+
+    @Test
+    void contextLoads() {
+    }
+
+}

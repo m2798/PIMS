@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<!-- namespace 必须对应 Mapper 接口全类名 -->
+<mapper namespace="com.mlt1.mapper.AdminMapper">
+    <!-- id = 接口方法名  resultType = 实体类全类名 -->
+    <select id="selectUser" resultType="com.mlt1.entity.Admin">
+        SELECT * FROM admin WHERE username = #{username} AND password = #{password}
+    </select>
+</mapper>
